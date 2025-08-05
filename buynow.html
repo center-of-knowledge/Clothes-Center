@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buy Now - Clothes-center</title>
+  
+  <link href="./output.css" rel="stylesheet">
+  <style>
+    
+    @keyframes square-pulse {
+      0%, 100% { transform: scale(1); background-color: #22c55e; }
+      50% { transform: scale(1.2); background-color: #16a34a; }
+    }
+    .empty-animation {
+      width: 60px;
+      height: 60px;
+      background-color: #22c55e;
+      margin: 20px auto;
+      border-radius: 8px;
+      animation: square-pulse 1s infinite;
+    }
+  </style>
+</head>
+<body class="bg-gray-100 min-h-screen flex flex-col">
+
+  
+  <nav class="bg-green-600 p-4 text-white flex justify-between items-center shadow-md">
+    <div class="text-2xl font-bold">Clothes-center</div>
+    <div class="space-x-6">
+      <a href="index.html" class="hover:underline">Home</a>
+      <a href="buynow.html" class="hover:underline">Buy Now</a>
+      <a href="about.html" class="hover:underline">About Us</a>
+    </div>
+  </nav>
+
+  
+  <header class="bg-green-200 text-center py-10">
+    <h1 class="text-4xl font-extrabold text-green-800">Your Shopping Cart</h1>
+    <p class="text-lg text-green-700 mt-2">All selected products are listed below</p>
+  </header>
+
+  
+  <main class="p-8 flex-1">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-2xl font-bold mb-6">Cart Items</h2>
+
+      
+      <div id="cartList" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+      </div>
+
+      
+      <div class="mt-8 flex justify-between items-center bg-white p-4 shadow rounded">
+        <h2 id="cartTotal" class="text-xl font-bold">Total: $0</h2>
+        <button id="checkoutBtn" class="bg-green-600 hover:bg-green-700 text-white px-6 py-2 rounded-lg font-semibold">
+          Remove from cart
+        </button>
+      </div>
+    </div>
+  </main>
+
+  
+  <footer class="bg-green-600 text-white text-center py-4 mt-6">
+    &copy; 2025 GroceryShop. All Rights Reserved.
+  </footer>
+
+  
+  <script src="app.js"></script>
+</body>
+</html>

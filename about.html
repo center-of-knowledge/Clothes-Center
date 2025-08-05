@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Clothes-center</title>
+  <link href="./output.css" rel="stylesheet">
+  <style>
+    
+    @keyframes fade-in {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .fade-in {
+      animation: fade-in 1s ease-out forwards;
+    }
+
+    
+    .hover-animate {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .hover-animate:hover {
+      transform: translateY(-8px) scale(1.03);
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    }
+  </style>
+</head>
+<body class="bg-gray-100 min-h-screen flex flex-col">
+
+  
+  <nav class="bg-green-600 p-4 text-white flex justify-between items-center shadow-md">
+    <div class="text-2xl font-bold">Clothes-center</div>
+    <div class="space-x-6">
+      <a href="index.html" class="hover:underline">Home</a>
+      <a href="buynow.html" class="hover:underline">Buy Now</a>
+      <a href="about.html" class="hover:underline">About Us</a>
+    </div>
+  </nav>
+
+  
+  <header class="bg-green-200 text-center py-10 fade-in">
+    <h1 class="text-4xl font-extrabold text-green-800">About Clothes-center</h1>
+    <p class="text-lg text-green-700 mt-2">Learn more about who we are and what we do</p>
+  </header>
+
+
+  <main class="p-8 flex-1">
+    <div class="max-w-6xl mx-auto text-center fade-in">
+
+      
+      <div class="mb-12">
+        <h2 class="text-3xl font-bold mb-4 text-green-700">Who We Are</h2>
+        <p class="text-gray-700 text-lg leading-relaxed max-w-3xl mx-auto">
+          At <span class="font-semibold text-green-700">Clothes-center</span>, We are committed to delivering stylish and premium-quality clothing directly to your doorstep.
+Our mission is to make fashion effortless and affordable while ensuring top-notch quality for every customer.
+        </p>
+      </div>
+
+      
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+        <div class="bg-white p-6 rounded shadow hover-animate fade-in">
+          <h3 class="text-xl font-bold text-green-700 mb-2">Our Mission</h3>
+          <p class="text-gray-600">
+            Bringing trendy and high‑quality clothing at competitive prices with a seamless online shopping experience.
+          </p>
+        </div>
+        <div class="bg-white p-6 rounded shadow hover-animate fade-in">
+          <h3 class="text-xl font-bold text-green-700 mb-2">Our Vision</h3>
+          <p class="text-gray-600">
+            To become the most trusted and loved online Clothes-center platform for families everywhere.
+          </p>
+        </div>
+        <div class="bg-white p-6 rounded shadow hover-animate fade-in">
+          <h3 class="text-xl font-bold text-green-700 mb-2">Our Values</h3>
+          <p class="text-gray-600">
+            Quality, affordability, customer satisfaction, and sustainability drive everything we do.
+          </p>
+        </div>
+      </div>
+
+
+      <div class="bg-white p-6 rounded shadow max-w-3xl mx-auto hover-animate fade-in mb-12">
+        <h3 class="text-2xl font-bold text-green-700 mb-4">Visit Us</h3>
+        <p class="text-gray-700 mb-2">Postal park jawahar colony road no-4, Patna, 800001, India</p>
+        <p class="text-gray-700 mb-2">Email: <a href="info@Clothes-center.com " class="text-green-600 underline">bittu141kr@gmail.com</a></p>
+        <p class="text-gray-700 mb-4">Phone: +91 7367935802</p>
+
+        
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d28786.956180584042!2d85.13971978173096!3d25.592634507314152!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ed58ae9d9b6d25%3A0xaf13607163d27f80!2z4KSV4KSC4KSV4KWc4KSs4KS-4KSXLCDgpJXgpYHgpK7gpY3gpLngpLDgpL7gpLAsIOCkquCkn-CkqOCkviwg4KSs4KS_4KS54KS-4KSw!5e0!3m2!1shi!2sin!4v1754413164247!5m2!1shi!2sin" width="700" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+      
+      <div class="bg-white p-6 rounded shadow max-w-3xl mx-auto hover-animate fade-in">
+        <h3 class="text-2xl font-bold text-green-700 mb-4">Contact Us</h3>
+        <form id="contactForm" class="space-y-4">
+          <input type="text" id="name" placeholder="Your Name" 
+                 class="w-full p-3 border rounded focus:outline-none focus:ring-2 focus:ring-green-500">
+          <input type="email" id="email" placeholder="Your Email" 
+                 class="w-full p-3 border rounded focus:outline-none focus:ring-2 focus:ring-green-500">
+          <textarea id="message" placeholder="Your Message" rows="4"
+                    class="w-full p-3 border rounded focus:outline-none focus:ring-2 focus:ring-green-500"></textarea>
+          <button type="submit" 
+                  class="bg-green-600 hover:bg-green-700 text-white px-6 py-2 rounded-lg font-semibold">
+            Send Message
+          </button>
+        </form>
+        <p id="formMessage" class="text-green-700 mt-4 hidden">Message sent successfully!</p>
+      </div>
+
+    </div>
+  </main>
+
+  
+  <footer class="bg-green-600 text-white text-center py-4 mt-6">
+    &copy; 2025 Clothes-center. All Rights Reserved.
+  </footer>
+
+  
+  <script> 
+    document.getElementById("contactForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const message = document.getElementById("message").value.trim();
+      const formMessage = document.getElementById("formMessage");
+
+      if (!name || !email || !message) {
+        alert("Please fill out all fields.");
+        return;
+      }
+
+      
+      const emailRegex = /^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$/;
+      if (!emailRegex.test(email)) {
+        alert("Please enter a valid email address.");
+        return;
+      }
+
+      
+      formMessage.classList.remove("hidden");
+      formMessage.textContent = "Message sent successfully!";
+      
+
+      document.getElementById("contactForm").reset();
+    });
+  </script>
+
+</body>
+</html>
